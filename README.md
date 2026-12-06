@@ -1,5 +1,9 @@
 # IntelliChat AI Assistant
 
+## 🌐 Live Demo
+
+[Launch IntelliChat AI](https://kunal-intellichat.streamlit.app/)
+
 ### Task ID: L1-01
 ### LangChain-Based Chatbot
 
